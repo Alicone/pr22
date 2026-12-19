@@ -1,6 +1,7 @@
 <!-- Autor - Roman(promahyc@gmail.com)-->
 <html>
 	<head>
+		<title>Hello World Page</title>
 	<link type="text/css" rel=stylesheet" meadia="all" href="style.css" /> 
 	</head>
 	<body>
