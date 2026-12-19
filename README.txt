@@ -1,0 +1,1 @@
+Это Привет МИР пример из GitHowTO tutorial.
