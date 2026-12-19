@@ -1,0 +1,36 @@
+[33mcommit 2f98e8fa6291b58a7b6c992e85215400298767ea[m[33m ([m[1;36mHEAD -> [m[1;32mmain[m[33m)[m
+Author: Плотников <promahyc@gmail.com>
+Date:   Sat Dec 19 12:32:37 2026 +0500
+
+    Added HTML headeer
+
+[33mcommit 279cfd3d8d72892f43f036a7bbb3bf7e8f215ecb[m
+Author: Плотников <promahyc@gmail.com>
+Date:   Sat Dec 19 12:29:57 2026 +0500
+
+    Added standart HTML tags
+
+[33mcommit e4d9fd6d5d5dcae903bdc359ffb1b88b1b4fcf58[m
+Author: Плотников <promahyc@gmail.com>
+Date:   Sat Dec 19 12:15:07 2026 +0500
+
+    Added h1 tag
+    :wq
+
+[33mcommit 10bf1651ff7063137131bf8a9d4206bfada5337d[m
+Author: Плотников <promahyc@gmail.com>
+Date:   Sat Dec 19 12:07:07 2026 +0500
+
+    Changes for c.html
+
+[33mcommit 7c7ab15a7e2b1be7f7e4c47460c6a50b71bb3c26[m
+Author: Плотников <promahyc@gmail.com>
+Date:   Sat Dec 19 12:06:33 2026 +0500
+
+    Changes for a.html and b.html
+
+[33mcommit b9dc1cda7b17b2ce59cfeb394930ba0ac72e1c34[m
+Author: Плотников <promahyc@gmail.com>
+Date:   Sat Dec 19 11:32:35 2026 +0500
+
+    Intial Commit
