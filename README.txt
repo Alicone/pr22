@@ -1,2 +1,2 @@
 Это Привет МИР пример из GitHowTO tutorial.
-(cahngeet in origin)
+(cahngeet in origin and pushed to shared)
